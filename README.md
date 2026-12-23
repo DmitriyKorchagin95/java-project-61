@@ -15,3 +15,7 @@
 [![asciicast](https://asciinema.org/a/cpLfuc95389qCsRHSL4fdjtbk.svg)](https://asciinema.org/a/cpLfuc95389qCsRHSL4fdjtbk)
 ### Ascinema Prime game demo
 [![asciicast](https://asciinema.org/a/CS5dcpOF2SLZ5lLEs93ml0nER.svg)](https://asciinema.org/a/CS5dcpOF2SLZ5lLEs93ml0nER)
+
+## Игры разума
+
+Набор из пяти консольных логических и математических мини-игр на Java: определение чётности числа, калькулятор, поиск наибольшего общего делителя (НОД), арифметическая прогрессия и проверка числа на простоту. Все игры объединены общим движком, который управляет игровым циклом, проверкой ответов и подсчётом побед. Для победы пользователю необходимо дать три правильных ответа подряд.
